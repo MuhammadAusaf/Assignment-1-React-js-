@@ -1,0 +1,60 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #eef8e8;
+  flex-direction: column;
+}
+
+
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  text-align: center;
+  background-color: green;
+  border-radius: 5px;
+}
+
+p {
+  text-align: center;
+  font-size: 1.2em;
+}
+
+img {
+  border-radius: 10px;
+  width: 600px;
+  box-shadow: inset;
+  text-align: center;
+  margin-left: 365px;
+
+}
+
+img:hover {
+  transform: scale(1.1);
+  box-shadow: 3px 3px 3px black;
+}
+
+ul {
+  font-size: 1.2em;
+  color: green;
+}
+
+table {
+  margin-left: 130px;
+  align-items: center;
+  font-size: 1.2em;
+  background-color: rgb(223, 247, 223);
+  border-radius: 10px;
+}
